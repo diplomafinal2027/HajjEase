@@ -12,7 +12,7 @@ export default defineConfig({
   plugins: [
     tsconfigPaths(),
     tanstackStart({ server: { entry: "server" } }),
-    nitro({ rollupConfig: { external: ["pg", "qrcode"] } }),
+    nitro(),
     viteReact(),
     tailwindcss(),
   ],
